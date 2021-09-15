@@ -1,1 +1,6 @@
-Welcome to the journal-entries-briannaorr1 wiki!
+# Welcome to Brianna's Journal wiki!
+## Python
+## JavaScript
+## Racket
+##  Matlab/Octave
+
