@@ -3,6 +3,8 @@ Python is a high-level, object-oriented programming language. It is widely used 
 
 ## Syntax & Semantics 
 
+
+
 ## Supported Paradigms
 ## Data Structures and Libraries 
 ## Under-the-hood
