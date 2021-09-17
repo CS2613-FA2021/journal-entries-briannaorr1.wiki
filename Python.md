@@ -1,4 +1,4 @@
-## Introduction 
+
 With Python becoming an increasing popular language, understanding it's functionality and best practices when using it is important. It is a high-level, object-oriented programming language that is widely used in machine learning, cloud computing and big data. The simplicity of the language makes it much easier to learn for new beginners like myself as its syntax is simple and English-like. The sub-sections below dive into what makes Python .... Python.
 
 ## Syntax & Semantics 
@@ -15,7 +15,7 @@ In defining my your own functions, the use of the colon, ':' and indentation bec
 ```
 ### Iteration
 The first thing that comes to mind when thinking of iteration is loops. The syntax for a while and for loop are shown in the snippets of 
-code below.
+code below.When comparing it to other languages the first thing that stands out is the minimal use of brackets. Contrary to other languages, the condition to be checked for the while loop falls between 'while' and ':'. As for the classic for loop, semi-colons are non-existent in this syntax compared to other languages. The keywords 'for', 'in' and the condition for looping are the fundamental parts of the statement.
  
 ```python
     while n < 5:
