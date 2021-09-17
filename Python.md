@@ -14,8 +14,8 @@ In defining my your own functions, the use of the colon, ':' and indentation bec
        
 ```
 ### Iteration
-The first thing that comes to mind when thinking of iteration is loops. The syntax for a while and for loop are shown in the snippets of 
-code below.When comparing it to other languages the first thing that stands out is the minimal use of brackets. Contrary to other languages, the condition to be checked for the while loop falls between 'while' and ':'. As for the classic for loop, semi-colons are non-existent in this syntax compared to other languages. The keywords 'for', 'in' and the condition for looping are the fundamental parts of the statement.
+The first thing that comes to mind when thinking of iteration are loops. The syntax for a while and for loop are shown in the snippets of 
+code below.When comparing it to other languages the first thing that stands out is the minimal use of brackets. Contrary to other languages, the condition to be checked for the while loop falls between 'while' and ':'. As for the classic for loop, semi-colons are non-existent in this syntax compared to other languages. The keywords 'for', 'in' and the number of iterations that will occur are the fundamental parts of the for loop in Python.
  
 ```python
     while n < 5:
