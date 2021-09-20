@@ -13,6 +13,13 @@ In defining my your own functions, the use of the colon, ':' and indentation bec
         return fah
        
 ```
+### Built-in Functions
+A range of built in functions are found within the Python Interpreter. The table below includes a few that I have stumbled across. 
+
+|Functions |Definition|
+|----------|----------|
+|input()   |If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input,
+           converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.                           |
 ### Iteration
 The first thing that comes to mind when thinking of iteration are loops. The syntax for a while and for loop are shown in the snippets of 
 code below.
