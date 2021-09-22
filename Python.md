@@ -18,8 +18,11 @@ A range of built in functions are found within the Python Interpreter. The table
 
 |Functions |Definition|
 |----------|----------|
-|input()   |If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input,
-           converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.                           |
+|input()   |If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input,|
+|          |converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.                           |
+|round()   |Return number rounded to ndigits precision after the decimal point.|
+|dict()    |Create a new dictionary. |
+|range()   |returns an an immutable sequence type. |
 ### Iteration
 The first thing that comes to mind when thinking of iteration are loops. The syntax for a while and for loop are shown in the snippets of 
 code below.
