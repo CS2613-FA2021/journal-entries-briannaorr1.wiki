@@ -18,11 +18,12 @@ A range of built in functions are found within the Python Interpreter. The table
 
 |Functions |Definition|
 |----------|----------|
+|dict()    |Create a new dictionary. |
 |input()   |If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input,|
 |          |converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.                           |
 |round()   |Return number rounded to ndigits precision after the decimal point.|
-|dict()    |Create a new dictionary. |
 |range()   |returns an an immutable sequence type. |
+
 ### Iteration
 The first thing that comes to mind when thinking of iteration are loops. The syntax for a while and for loop are shown in the snippets of 
 code below.
@@ -41,6 +42,19 @@ code below.
 When comparing it to other languages the first thing that stands out is the minimal use of brackets. Contrary to other languages, the condition to be checked for the while loop falls between 'while' and ':'. As for the classic for loop, semi-colons are non-existent in this syntax compared to other languages. The keywords 'for', 'in' and the number of iterations that will occur are the fundamental parts of the for loop in Python.
 
 ## Supported Paradigms
+Object- Oriented Programming
+Python supports all the object-oriented programming concepts. The snippet of code below, shows the basic structure required to create a class. If we were to compare Python with Java, it becomes apparent that the overall structure is the same, within the class it's constructor and affiliated methods are defined. 
+```python
+    class Berries:
+         def__init__(self, name):
+           self.name = name
+
+
+
+Functional Programming 
+Talk about modules
+
+
 ## Data Structures and Libraries 
 ## Under-the-hood
 
