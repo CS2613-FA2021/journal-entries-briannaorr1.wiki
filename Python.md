@@ -24,6 +24,8 @@ A range of built in functions are found within the Python Interpreter. The table
 |round()   |Return number rounded to ndigits precision after the decimal point.|
 |range()   |returns an an immutable sequence type. |
 
+
+
 ### Iteration
 The first thing that comes to mind when thinking of iteration are loops. The syntax for a while and for loop are shown in the snippets of 
 code below.
@@ -43,19 +45,30 @@ When comparing it to other languages the first thing that stands out is the mini
 
 ## Supported Paradigms
 Object- Oriented Programming
-Python supports all the object-oriented programming concepts. The snippet of code below, shows the basic structure required to create a class. If we were to compare Python with Java, it becomes apparent that the overall structure is the same, within the class it's constructor and affiliated methods are defined. 
+Python supports all the object-oriented programming concepts. The snippet of code below, shows the basic structure required to create a class. If we were to compare Python with Java, it becomes apparent that the overall structure is the same, i.e. within the class it's constructor and affiliated methods if it has any are defined.
+ 
 ```python
     class Berries:
          def__init__(self, name):
            self.name = name
-
-
+         def getName()
+           return self.name
+```
 
 Functional Programming 
-Talk about modules
+This paradigm is also supported by Python and is made clear with the ability to make modules and two special functions map() and filter(), as both of these functions take another function as one of their arguments. The other parameter is an iterable.
 
 
-## Data Structures and Libraries 
+## Data Structures and Libraries
+Python  implements the following data structures:
+-Dictionaries
+-Tuples
+-Lists
+-Sets
+
+
+ 
 ## Under-the-hood
+It's interesting to know that C was used to develop 
 
 [See references here!]()
