@@ -44,7 +44,8 @@ code below.
 When comparing it to other languages the first thing that stands out is the minimal use of brackets. Contrary to other languages, the condition to be checked for the while loop falls between 'while' and ':'. As for the classic for loop, semi-colons are non-existent in this syntax compared to other languages. The keywords 'for', 'in' and the number of iterations that will occur are the fundamental parts of the for loop in Python.
 
 ## Supported Paradigms
-Object- Oriented Programming
+
+### Object- Oriented Programming
 Python supports all the object-oriented programming concepts. The snippet of code below, shows the basic structure required to create a class. If we were to compare Python with Java, it becomes apparent that the overall structure is the same, i.e. within the class it's constructor and affiliated methods if it has any are defined.
  
 ```python
@@ -59,7 +60,7 @@ Functional Programming
 This paradigm is also supported by Python and is made clear with the ability to make modules and two special functions map() and filter(), as both of these functions take another function as one of their arguments. The other parameter is an iterable.
 
 
-## Data Structures and Libraries
+### Data Structures and Libraries
 Python  implements the following data structures:
 -Dictionaries
 -Tuples
