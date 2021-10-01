@@ -56,12 +56,12 @@ Python supports all the object-oriented programming concepts. The snippet of cod
            return self.name
 ```
 
-Functional Programming 
+[Functional Programming] (https://realpython.com/python-functional-programming/)
 This paradigm is also supported by Python and is made clear with the ability to make modules and two special functions map() and filter(), as both of these functions take another function as one of their arguments. The other parameter is an iterable.
 
 
 ### Data Structures and Libraries
-Python  implements the following data structures:
+Python implements the following data structures:
 -Dictionaries
 -Tuples
 -Lists
@@ -70,6 +70,6 @@ Python  implements the following data structures:
 
  
 ## Under-the-hood
-It's interesting to know that C was used to develop 
+
 
 [See references here!]()
