@@ -56,7 +56,7 @@ Python supports all the object-oriented programming concepts. The snippet of cod
            return self.name
 ```
 
-[Functional Programming] (https://realpython.com/python-functional-programming/)
+
 This paradigm is also supported by Python and is made clear with the ability to make modules and two special functions map() and filter(), as both of these functions take another function as one of their arguments. The other parameter is an iterable.
 
 
@@ -68,8 +68,8 @@ Python implements the following data structures:
 -Sets
 
 
- 
 ## Under-the-hood
-
+Contrary to what most people believe Python is actually is both an interpreted and compiled language. It is simply an interpreter with a compiler.
 
 [See references here!]()
+[Functional Programming] (https://realpython.com/python-functional-programming/)
