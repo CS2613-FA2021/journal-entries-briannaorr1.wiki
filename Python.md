@@ -72,4 +72,3 @@ Python implements the following data structures:
 Contrary to what most people believe Python is actually is both an interpreted and compiled language. It is simply an interpreter with a compiler.
 
 [See references here!]()
-[Functional Programming] (https://realpython.com/python-functional-programming/)
