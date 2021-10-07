@@ -11,11 +11,13 @@ The language defines the following primitive data types:
 
 |Operators | Type |
 |----------|------|
-|+|Addition, Binary|
-|-|Subtraction, Binary & Unary|
-|*|Multiplication, Binary|
-|/|Division, Binary|
-|typeof| Unary|
+|+  (Addition)|Arithmetic,Binary|
+|-  (Subtraction)| Arithmetic, Binary & Unary|
+|*  (Multiplication)| Arithmetic, Binary|
+|/  (Division)|Arithmetic, Binary|
+|typeof|Unary|
+|&&  (AND)| Logical, Binary|
+|  OR| Logical, Binary|
 
 
  
