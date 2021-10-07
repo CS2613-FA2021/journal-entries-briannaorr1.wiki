@@ -20,6 +20,13 @@ The language defines the following primitive data types:
 |  OR| Logical, Binary|
 
 
+#Keywords
+Keywords are crucial to the correct use of a programming language
+|Keyword| Definition|
+|-------|-----------|
+|const|indicates that the following word represents a constant|
+|let|indicates that the proceeding word is a variable |
+
  
 
 
