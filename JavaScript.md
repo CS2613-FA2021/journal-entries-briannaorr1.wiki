@@ -10,7 +10,7 @@ The language has the following primitive data types:
 - Null 
 - Undefined
 
-In addition to the this operators are used. The ones that JavaScript contains are found with
+In addition to the this operators are used. 
 |Operators | Type |
 |----------|------|
 |+  (Addition)|Arithmetic,Binary|
@@ -95,4 +95,11 @@ const sayHello = () =>{
 ```
 Implementing functions allows JavaScript to support functional programming.
 
+Objects 
+The language also supports the object-oriented programming. An object is really just a collection of properties. 
 
+```JavaScript
+const dog = { name: "Riley", weight :7}
+```   
+
+The instance of the dog object above has name and weight as properties. 
