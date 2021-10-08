@@ -93,13 +93,12 @@ const sayHello = () =>{
  console.log("Hello!"); 
 }
 ```
-Implementing functions allows JavaScript to support functional programming.
+The implementation of functions is the core to JavaScript's functional programming paradigm. 
 
 ### Objects 
-The language also supports the object-oriented programming. An object is really just a collection of properties. 
-
-```JavaScript
-const dog = { name: "Riley", weight :7}
-```   
-
-The instance of the dog object above has name and weight as properties. As such instances of objects are defined using similar syntax above.  
+JavaScript also supports object-oriented programming.The language provides us with multiple ways to create an object. An object can be created using any of the following methods:
+- using an object literal (for the creation  of a single object)
+- with the keyword new (for the creation  of a single object)
+- Defining an object constructor which is then used to create objects of the constructed type
+- creating an object using Object.create()
+ 
