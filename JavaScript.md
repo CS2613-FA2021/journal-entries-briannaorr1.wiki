@@ -23,7 +23,7 @@ In addition to the this operators are used.
 
 
 ### Keywords and Reserved Words 
-Keywords are reserved words are play a crucial role in the development of programs. Below are the few that JavaScript contains. 
+Keywords and reserved words play a crucial role in the development of programs. Below are the few that JavaScript contains. 
 
 #### Keywords
 - break
@@ -95,11 +95,11 @@ const sayHello = () =>{
 ```
 Implementing functions allows JavaScript to support functional programming.
 
-Objects 
+### Objects 
 The language also supports the object-oriented programming. An object is really just a collection of properties. 
 
 ```JavaScript
 const dog = { name: "Riley", weight :7}
 ```   
 
-The instance of the dog object above has name and weight as properties. 
+The instance of the dog object above has name and weight as properties. As such instances of objects are defined using similar syntax above.  
