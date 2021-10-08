@@ -93,3 +93,6 @@ const sayHello = () =>{
  console.log("Hello!"); 
 }
 ```
+Implementing functions allows JavaScript to support functional programming.
+
+
