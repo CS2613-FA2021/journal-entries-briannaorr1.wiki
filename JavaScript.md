@@ -7,6 +7,8 @@ The language defines the following primitive data types:
 - Boolean
 - Strings
 - Symbol
+- Null 
+- Undefined
 
 
 |Operators | Type |
@@ -25,7 +27,8 @@ Keywords are crucial to the correct use of a programming language
 |Keyword| Definition|
 |-------|-----------|
 |const|indicates that the following word represents a constant|
-|let|indicates that the proceeding word is a variable |
+|let|indicates that the successive word is a variable |
+| | |
 
  
 
