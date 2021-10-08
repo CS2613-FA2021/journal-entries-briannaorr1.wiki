@@ -22,11 +22,21 @@ The language defines the following primitive data types:
 |  OR| Logical, Binary|
 
 
-# Keywords
-Keywords are crucial to the correct use of a programming language
+# Keywords & Reserved Words 
+Keywords are reserved words are crucial in defining what a program does. The following table contains the words that JavaScript has reserved.  
+
 |Keyword| Definition|
 |-------|-----------|
+|break| |
+|case| |
+|catch| | 
+|class| |
 |const|indicates that the following word represents a constant|
+|continue| |
+|debugger| |
+|default| |
+|delete | |
+|do| |
 |let|indicates that the successive word is a variable |
 | | |
 
