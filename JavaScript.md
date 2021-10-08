@@ -70,17 +70,26 @@ Keywords are reserved words are play a crucial role in the development of progra
 - yield 
 
 ### Functions 
-A function is created with an expression that starts with the keyword function. The definition lies between the curly braces {}. If the function requires parameters these are placed within parentheses , if parameters are not required it is left empty as with other programming languages.  The code snippet below gives an example of how functions are defined. The function sayHello() prints the "Hello". 
+A function is created with an expression that starts with the keyword function. The definition lies between the curly braces, {}. If the function requires parameters these are placed within parentheses , if parameters are not required it is left empty as with other programming languages.  The code snippet below gives multiple examples of how functions may be defined and declared.  
 
-JavaScript
-```
+
+```JavaScript
 const sayHello = function(){
  console.log("Hello!"); 
 }
+```
 
+```JavaScript
+//Declaration  Notation
+function sayHello(){
+ console.log("Hello!"); 
+}
 
+```
 
-
- 
-
-
+```JavaScript
+//Arrow Notation
+const sayHello = () =>{
+ console.log("Hello!"); 
+}
+```
