@@ -102,4 +102,6 @@ JavaScript also supports object-oriented programming.The language provides us wi
 - Defining an object constructor which is then used to create objects of the constructed type
 - creating an object using Object.create()
  
+Supports prototypical inheritance
+
 [See references here](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript-References)
