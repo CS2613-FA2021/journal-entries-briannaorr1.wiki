@@ -70,7 +70,7 @@ Keywords and reserved words play a crucial role in the development of programs. 
 - yield 
 
 ### Functions 
-A function is created with an expression that starts with the keyword function. The definition lies between the curly braces, {}. If the function requires parameters these are placed within parentheses , if parameters are not required it is left empty as with other programming languages.  The code snippet below gives multiple examples of how functions may be defined and declared.  
+A function is created with an expression that starts with the keyword function. The definition lies between the curly braces, {}. If the function requires parameters these are placed within parentheses, if parameters are not required it is left empty as with other programming languages.  The code snippet below gives multiple examples of how functions may be defined and declared.  
 
 
 ```JavaScript
@@ -95,27 +95,27 @@ const sayHello = () =>{
 ```
 
 #### Async Functions
-JavaScript is single threaded, hence promises simplify asynchronous tasks when they are used. However writing promise-based functions is simplified even further when using the async and await keywords. The async keyword indicates that a promise will be returned. 
+JavaScript is single threaded, hence promises simplify asynchronous tasks when they are used. However writing promise-based functions is simplified even further when using the 'async' and 'await' keywords. The 'async' keyword indicates that a promise will be returned. 
 
 ### Objects  and Classes 
 JavaScript also supports object-oriented programming. The language provides us with multiple ways to create an object. An object can be created using any of the following methods:
-- using an object literal (for the creation  of a single object)
-- with the keyword new (for the creation  of a single object)
-- Defining an object constructor which is then used to create objects of the constructed type
+- using an object literal (to create a single object)
+- with the keyword new (to create a single object)
+- defining an object constructor which is then used to create objects of the constructed type
 - creating an object using Object.create()
 
-Example of using an object literal
+Ex1.Using an object literal
 ```JavaScript
 const chip = {brand:"Lays", calories:180};
 ```
-Example of using the keyword new (for the creation  of a single object)
+Ex2. Using the keyword new 
 ```JavaScript
 const chip = new Object();
 chip.brand = "Lays";
 chip.calories = "180";
 ```
 
-Example of defining an object constructor which is then used to create objects of the constructed type.
+Ex3. Defining an object constructor which is then used to create objects of the constructed type.
 ```JavaScript
 function chip(brand, calories){
   this.brand = brand;
@@ -123,12 +123,12 @@ function chip(brand, calories){
 }
 ```
 
-Example of creating an object using Object.create()
+Ex4. Creating an object using Object.create()
 ```JavaScript
 const chip = Object.create({ brand: "Lays", calories: 180 });
 ```
 
-Similar to Java,  a  class is defined by using the class keyword. The snippet of code below indicates that the declaration of  methods and functions differs. You might have noticed that within the class, methods lack the keyword function. This is a result of function declarations being hoisted versus the class declaration which is not. 
+Similar to Java,  a class is defined by using the 'class' keyword. The snippet of code below indicates that the declaration of  methods and functions differs. You might have noticed that within the class, methods lack the keyword function. This is a result of function declarations being hoisted versus the class declaration which is not. 
 
 ```JavaScript 
 public class chip{
@@ -140,7 +140,7 @@ public class chip{
 }
 ```
 ### Inheritance
-Inheritance is also neatly supported. Similar to Java, the keyword 'extends' is used to indicate that a class is inheriting all aspects of the class that is stated after it. 
+Inheritance is also nicely supported. Similar to Java, the keyword 'extends' is used to indicate that a class is inheriting all aspects of the class that is stated after it. 
 
 ```JavaScript 
 public class potatoChip extends chip{
@@ -159,13 +159,13 @@ The order in which the words 'super' and 'this' appear in the code is crucial. T
 ### Arrays
 Arrays can be created using an array literal and the keyword 'new'. 
 
-Example of creating an array using an array literal
+Ex1.Creating an array using an array literal
 
 ```JavaScript 
 let arr0 = [1, 2, 3]; 
 ```
 
-Example of creating an array using the 'new' keyword. 
+Ex2. Creating an array using the 'new' keyword. 
 ```JavaScript 
 let arr1 = new Array(1,2,3);  
 ```
