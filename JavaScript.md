@@ -137,6 +137,7 @@ public class chip{
     this.brand = brand;
     this.calories = calories;
   }
+
 }
 ```
 ### Inheritance
@@ -149,9 +150,26 @@ public class potatoChip extends chip{
     this.type = type; 
 
   }
+  
 }
 ```
 The key thing to take away from the snippet of code above is the order in which the words 'super' and 'this' are used. The word 'super' MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
+
+### Arrays
+Arrays can be created using an array literal and the keyword 'new'. 
+
+Example of creating an array using an array literal
+
+```JavaScript 
+let arr0 = [1, 2, 3]; 
+```
+
+Example of creating an array using the 'new' keyword. 
+```JavaScript 
+let arr1 = new Array(1,2,3);  
+```
+
+
 
  
 Supports prototypical inheritance
