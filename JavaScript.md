@@ -106,6 +106,30 @@ JavaScript also supports object-oriented programming. The language provides us w
 - creating an object using Object.create()
 
 Example of using an object literal
+```JavaScript
+const chip = {brand:"Lays", calories:180};
+```
+Example of using the keyword new (for the creation  of a single object)
+```JavaScript
+const chip = new Object();
+chip.brand = "Lays";
+chip.calories = "180";
+```
+
+Example of defining an object constructor which is then used to create objects of the constructed type.
+```JavaScript
+function chip(brand, calories){
+  this.brand = brand;
+  this.calories = model;
+}
+```
+
+Example of creating an object using Object.create()
+```JavaScript
+const chip = Object.create({ brand: "Lays", calories: 180 });
+```
+####Inheritance
+
  
 Supports prototypical inheritance
 
