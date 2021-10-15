@@ -93,14 +93,19 @@ const sayHello = () =>{
  console.log("Hello!"); 
 }
 ```
-The implementation of functions is the core to JavaScript's functional programming paradigm. 
+It's important to note that functions within classes are defined without the function key word. 
+
+#### Async Functions
+JavaScript is single threaded, hence promises simplify asynchronous tasks when they are used. However writing promise-based functions is simplified even further when using the async and await keywords. The async keyword indicates that a promise will be returned. Within these functions the await keyword can be used.  
 
 ### Objects 
-JavaScript also supports object-oriented programming.The language provides us with multiple ways to create an object. An object can be created using any of the following methods:
+JavaScript also supports object-oriented programming. The language provides us with multiple ways to create an object. An object can be created using any of the following methods:
 - using an object literal (for the creation  of a single object)
 - with the keyword new (for the creation  of a single object)
 - Defining an object constructor which is then used to create objects of the constructed type
 - creating an object using Object.create()
+
+Example of using an object literal
  
 Supports prototypical inheritance
 
