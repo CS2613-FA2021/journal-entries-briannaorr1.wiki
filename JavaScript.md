@@ -139,8 +139,8 @@ public class chip{
   }
 }
 ```
-#### Inheritance
-Inheritance is also neatly supported. Similar to Java, the keyword extends is used to indicate that a class is inheriting all aspects of the class that is stated after it. 
+### Inheritance
+Inheritance is also neatly supported. Similar to Java, the keyword 'extends' is used to indicate that a class is inheriting all aspects of the class that is stated after it. 
 
 ```JavaScript 
 public class potatoChip extends chip{
@@ -151,7 +151,7 @@ public class potatoChip extends chip{
   }
 }
 ```
-The key thing to take away from the snippet of code above is the order in which the words 'super' and 'this' are used. The word super MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
+The key thing to take away from the snippet of code above is the order in which the words 'super' and 'this' are used. The word 'super' MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
 
  
 Supports prototypical inheritance
