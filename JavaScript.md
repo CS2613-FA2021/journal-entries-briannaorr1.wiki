@@ -93,10 +93,9 @@ const sayHello = () =>{
  console.log("Hello!"); 
 }
 ```
-It's important to note that functions within classes are defined without the function key word. 
 
 #### Async Functions
-JavaScript is single threaded, hence promises simplify asynchronous tasks when they are used. However writing promise-based functions is simplified even further when using the async and await keywords. The async keyword indicates that a promise will be returned. Within these functions the await keyword can be used.  
+JavaScript is single threaded, hence promises simplify asynchronous tasks when they are used. However writing promise-based functions is simplified even further when using the async and await keywords. The async keyword indicates that a promise will be returned. 
 
 ### Objects  and Classes 
 JavaScript also supports object-oriented programming. The language provides us with multiple ways to create an object. An object can be created using any of the following methods:
@@ -150,10 +149,12 @@ public class potatoChip extends chip{
     this.type = type; 
 
   }
-  
+  getNumOfCals(){
+    this.calories;
+  }
 }
 ```
-The key thing to take away from the snippet of code above is the order in which the words 'super' and 'this' are used. The word 'super' MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
+The order in which the words 'super' and 'this' appear in the code is crucial. The word 'super' MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
 
 ### Arrays
 Arrays can be created using an array literal and the keyword 'new'. 
@@ -168,10 +169,5 @@ Example of creating an array using the 'new' keyword.
 ```JavaScript 
 let arr1 = new Array(1,2,3);  
 ```
-
-
-
- 
-Supports prototypical inheritance
 
 [See references here](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript-References)
