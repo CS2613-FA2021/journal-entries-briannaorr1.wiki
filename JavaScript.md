@@ -128,7 +128,7 @@ Example of creating an object using Object.create()
 ```JavaScript
 const chip = Object.create({ brand: "Lays", calories: 180 });
 ```
-####Inheritance
+#### Inheritance
 
  
 Supports prototypical inheritance
