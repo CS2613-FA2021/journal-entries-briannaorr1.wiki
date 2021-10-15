@@ -157,7 +157,7 @@ public class potatoChip extends chip{
 The order in which the words 'super' and 'this' appear in the code is crucial. The word 'super' MUST be used before the keyword 'this'. Flipping this will definitely result in an error. 
 
 ### Arrays
-Arrays can be created using an array literal and the keyword 'new'. 
+Arrays can be created using an array literal or the keyword 'new'. 
 
 Ex1.Creating an array using an array literal
 
