@@ -169,5 +169,6 @@ Ex2. Creating an array using the 'new' keyword.
 ```JavaScript 
 let arr1 = new Array(1,2,3);  
 ```
-
+### Libraries 
+As we all know libraries make our lives much easier as programmers as they allow us to reuse code that has already been written to solve the problem at hand. Node.js an interpreter and environment for running JavaScript contains many built-in useful modules commonly referred to as libraries. These include the assert, events, http, https, readline, url, and a bunch more. 
 [See references here](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript-References)
