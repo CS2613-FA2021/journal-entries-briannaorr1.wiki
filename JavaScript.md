@@ -26,48 +26,12 @@ In addition to this, operators are used.
 Keywords and reserved words play a crucial role in the development of programs. Below are the few that JavaScript contains. 
 
 #### Keywords
-- break
-- case 
-- catch 
-- default
-- delete
-- do 
-- else 
-- finally
-- for
-- function
-- if 
-- in 
-- instanceof 
-- new 
-- return 
-- switch
-- this 
-- throw
-- try 
-- typeof
-- var
-- void 
-- while
-- with 
+break, case, catch, default, delete, do ,else, finally, for, function, if,
+instanceof, new, return, switch, this, throw, try, typeof, var, void, while, with 
  
 #### Reserved Words 
-- class 
-- const 
-- enum 
-- export 
-- extends
-- import 
-- super 
-- implements 
-- interface
-- let 
-- package
-- private 
-- protected 
-- public 
-- static 
-- yield 
+class, const, enum, export, extends, import, super, implements, interface
+let, package, private, protected, public, static, yield 
 
 ### Functions 
 A function is created with an expression that starts with the keyword function. The definition lies between the curly braces, {}. If the function requires parameters these are placed within parentheses, if parameters are not required it is left empty as with other programming languages.  The code snippet below gives multiple examples of how functions may be defined and declared.  
@@ -170,5 +134,5 @@ Ex2. Creating an array using the 'new' keyword.
 let arr1 = new Array(1,2,3);  
 ```
 ### Libraries 
-As we all know libraries make our lives much easier as programmers as they allow us to reuse code that has already been written to solve the problem at hand. Node.js an interpreter and environment for running JavaScript contains many built-in useful modules commonly referred to as libraries. These include the assert, events, http, https, readline, url, and a bunch more. 
+Libraries make our lives as programmers much easier, as they allow us to reuse code that has already been written to solve a problem at hand. Node.js, an interpreter and environment for running JavaScript, contains many built-in useful modules commonly referred to as libraries. The built-in libraries include the assert, buffer, child_process, cluster , crypto and a few more that can be found here,[additional built-in libraries](https://www.w3schools.com/nodejs/ref_modules.asp)
 [See references here](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript-References)
