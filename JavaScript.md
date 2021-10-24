@@ -137,6 +137,6 @@ let arr1 = new Array(1,2,3);
 Libraries make our lives as programmers much easier, as they allow us to reuse code that has already been written to solve a problem at hand. Node.js, an interpreter and environment for running JavaScript, contains many built-in useful modules commonly referred to as libraries. The built-in libraries include the assert, buffer, child_process, cluster , crypto and a few more that can be found here,[additional built-in libraries](https://www.w3schools.com/nodejs/ref_modules.asp)
 
 ### Working with HTTP Requests
-
+JavaScript allows us to interact with APIs by using XMLHttpRequest, fetch (built-in browser objects), Axios and jQuery(libraries). To use the XMLHttpRequest method one has to first create a XMLHttpRequest object using the 'new' keyword. 
 
 [See references here](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript-References)
