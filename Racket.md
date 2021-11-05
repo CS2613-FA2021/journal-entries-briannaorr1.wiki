@@ -12,6 +12,8 @@ Comments are generally used for meaningful documentation. A comment can be writt
 
 ```
 ### Defining variables and functions
+The keyword define is used to bind a name to a value or function definition. This is done as such: 
+
 ```Racket
 ;Defining a variable
 (define x 3)
@@ -20,4 +22,4 @@ Comments are generally used for meaningful documentation. A comment can be writt
 (define (printMessage) "Have a nice day :)")
 (printMessage)
 ```
-
+The ability to define structured programs is heavily dependent on the functios
