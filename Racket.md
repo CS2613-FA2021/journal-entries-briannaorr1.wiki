@@ -22,4 +22,4 @@ The keyword define is used to bind a name to a value or function definition. Thi
 (define (printMessage) "Have a nice day :)")
 (printMessage)
 ```
-The ability to define structured programs is heavily dependent on the functios
+The crux of functional programming lies within defining functions and variables, hence the syntax is very important. Brackets are essential for these definitions as they encompass the definition of the function or variable.
