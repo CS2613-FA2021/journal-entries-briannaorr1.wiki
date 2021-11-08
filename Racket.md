@@ -22,4 +22,6 @@ The keyword define is used to bind a name to a value or function definition. Thi
 (define (printMessage) "Have a nice day :)")
 (printMessage)
 ```
-The crux of functional programming lies within defining functions and variables, hence the syntax is very important. Brackets are essential for these definitions as they encompass the definition of the function or variable.
+The crux of functional programming lies within defining functions and variables, hence the syntax is very important. Parentheses are essential for these definitions as they encompass the definition of the function or variable. So how are these functions called ?To call a function the name of the function is placed within the parentheses and its parameters are passed in one after the other separated by a space. 
+
+Naturally, one may think of arithmetic when thinking of function definitions. Unlike the languages we have previously studied, Racket uses prefix order operation instead of infix (operators are placed between operands)
