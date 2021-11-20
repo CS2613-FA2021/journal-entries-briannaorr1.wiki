@@ -46,8 +46,31 @@ As the name suggests, a pair is a data structure that holds two values which can
 Lists hold a sequence of values, these values can be of any type. 
 
 ```Racket
-;Making a  list with the keyword list and '
+;this constructs a list
 (list 97 88 90)
+
+;this is a list as well
 '(97 88 90)
 ```
- 
+There is also a special type of list, called an association list where every element is a pair which holds a key and a value.
+#### Vectors 
+Vectors are deemed as an array of values (as its length is fixed), which are indexed by their location. 
+
+```Racket
+;This is a vector
+(define vec1(vector "lets" "go" 42))
+```
+
+#### Hash Tables
+A Hash table maps keys to values, pretty similar to dictionaries in Python. 
+
+#### Structure Types 
+User defined data structure with an arbitrary number of fields. Similar to a hash table, a structure allows access to its fields by using the field's name.
+
+
+#### Mutability of Data Structures 
+Pairs, lists and association lists are immutable while hash tables, vectors and the structure type can be made mutable or immutable the choice is yours.  
+
+#### Libraries / Modules 
+Racket supports the use of modules and sub-modules. These are typically used using the #lang line followed by the name of the module.
+
