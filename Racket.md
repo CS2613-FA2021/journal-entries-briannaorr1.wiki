@@ -35,5 +35,19 @@ Racket has implements the following fundamental data structures:
 - Structure 
 
 #### Pairs 
-Pairs as the name suggests holds two values 
+As the name suggests, a pair is a data structure that holds two values which can be accessed by calling the functions car and cdr on the pair. 'car' returns the first value of the pair while 'cdr' returns the last value of the pair. 
+
+```Racket
+;Making a pair and returning the 1st element of the pair
+(car(cons 3 2))
+```
+
+#### Lists
+Lists hold a sequence of values, these values can be of any type. 
+
+```Racket
+;Making a  list with the keyword list and '
+(list 97 88 90)
+'(97 88 90)
+```
  
