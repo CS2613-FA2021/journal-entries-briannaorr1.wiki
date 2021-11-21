@@ -27,7 +27,7 @@ The crux of functional programming lies within defining functions and variables,
 Naturally, one may think of arithmetic when thinking of function definitions. Unlike the languages we have previously studied, Racket uses prefix order operation instead of infix (operators are placed between operands)
 
 ### Data Structures
-Racket has implements the following fundamental data structures: 
+Racket's Fundamental Data Structures: 
 - Pairs
 - Lists, Association Lists
 - Vectors 
