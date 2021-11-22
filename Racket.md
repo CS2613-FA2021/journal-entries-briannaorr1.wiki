@@ -72,5 +72,11 @@ User defined data structure with an arbitrary number of fields. Similar to a has
 Pairs, lists and association lists are immutable while hash tables, vectors and the structure type can be made mutable or immutable the choice is yours.  
 
 #### Libraries / Modules 
-Racket supports the use of modules and sub-modules. These are typically used using the #lang line followed by the name of the module.
+Racket supports the use of modules and sub-modules. These are typically used using the #lang line followed by the name of the module. The common libraries include : racket/draw, racket/gui, pict and 2htdp/image which are commonly used for dealing with graphics and GUIs. 
+
+#### Working with XML 
+The library xml/path provides many useful functionalities for working with XML documents. The following procedures(functions) are very useful for extracting and analyzing data:
+- (load-xexpr text): returns an X-expr for the given XML file
+- (se-path*/list p xe) : returns all values  specified by the path, p in the X-expression, xe as a list
+- (se-path* p xe) : returns the first value of the list that (se-path*/list p xe) returns
 
