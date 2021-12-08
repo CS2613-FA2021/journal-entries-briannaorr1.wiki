@@ -1,3 +1,5 @@
+MATLAB is often used by scientists and engineers to design and analyze systems. These systems often require high mathematical tools and models for prototyping ,making MATLAB a prime tool for analysis.
+
 #### [Arithmetic Operations Summary](https://www.mathworks.com/help/matlab/arithmetic.html) 
 | Arithmetic Symbol | Description |
 |-------------------|-------------|
@@ -29,13 +31,14 @@ array(1) = 5;
 ```
 
 #### Data Structures 
-MATLAB has arrays, tables, structures and cell arrays as data structures. It is interesting to note that everything in MATLAB is an array. I find that structures resemble an object as you are able to define fields and assign it a value. Here the structure has an  x-coordinate and y-coordinate.
+MATLAB has arrays, tables, structures and cell arrays as data structures. It is interesting to note that everything in MATLAB is an array. I find that structures resemble an object as you are able to define fields and assign it a value. Here the structure has an  xCoordinate and yCoordinate.
 ``` MATLAB 
-point =  struct('x-coordinate',12,'y-coordinate',45)
+point =  struct('xCoordinate',12,'yCoordinate',45) % this is a struct
 ```
-Cell arrays are also super beneficial as the allow for the storage of unlike data types. So a string and a  double could be placed within a cell. 
+To access elements within a struct the '.' dot operator is used with the name of the field you would like to access. Say we would like to access the x-coordinate value, the statement would become "point.xCoordinate". Cell arrays are also super beneficial as the allow for the storage of unlike data types. So a string and a  double could be placed within a cell.  
+
 
 #### Plotting 
-MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis. There are many functions related to visualizing data such as scatter(), title(‘figure title’), xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
+MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis. There are many functions related to visualizing data such as scatter(), title(‘figure title’),xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
 
 
