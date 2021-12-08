@@ -2,5 +2,5 @@
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/Python)
 ## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/JavaScript)
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/Racket)
-## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/Matlab&Octave)
+## [MATLAB](https://github.com/CS2613-FA2021/journal-entries-briannaorr1/wiki/MATLAB)
 
