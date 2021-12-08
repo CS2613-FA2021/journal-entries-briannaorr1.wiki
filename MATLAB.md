@@ -1,12 +1,21 @@
 #### Data Types 
 MATLAB is a dynamically typed language, like Python, hence there is no need to declare the data type when declaring variables. The commonly used data types are characters, integers and doubles. 
 
+#### Reading Data In 
+External Data is normally needed for analysis.  A few functions commonly used to import data are readmatrix(), readtables() and readcell(). These are used to get the  data into an array or array-like structure for easy access. To index into an array we would use parentheses, stating the index of the data used. In the snippet of code below the first element is being assigned the value 5. 
+
+``` MATLAB 
+array = [ 1 2 3 4 5]; 
+array(1) = 5;
+```
+
+
 #### [Arithmetic Operations Summary](https://www.mathworks.com/help/matlab/arithmetic.html) 
 | Arithmetic Symbol | Description |
 |-------------------|-------------|
 | +                 | add numbers or appends strings |
 |-                  | subtraction|
-|.*                 | multipies two numbers|
+|.*                 | multiplies two numbers|
 |*                  | performs matrix multiplication|    
 |./                 | performs right array division |
 |.\               | performs left array division |
