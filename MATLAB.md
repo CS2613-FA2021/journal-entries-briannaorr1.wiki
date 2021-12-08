@@ -29,9 +29,13 @@ array(1) = 5;
 ```
 
 #### Data Structures 
-MATLAB has arrays, tables, structures and cell arrays as data structures. It is interesting to note that everything in MATLAB is an array. 
+MATLAB has arrays, tables, structures and cell arrays as data structures. It is interesting to note that everything in MATLAB is an array. I find that structures resemble an object as you are able to define fields and assign it a value. Here the structure has an  x-coordinate and y-coordinate.
+``` MATLAB 
+point =  struct('x-coordinate',12,'y-coordinate',45)
+```
+Cell arrays are also super beneficial as the allow for the storage of unlike data types. So a string and a  double could be placed within a cell. 
 
 #### Plotting 
-MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis.There are many functions related to visualizing data such as scatter(), title(‘figure title’), xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
+MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis. There are many functions related to visualizing data such as scatter(), title(‘figure title’), xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
 
 
