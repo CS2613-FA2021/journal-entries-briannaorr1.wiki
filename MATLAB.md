@@ -42,5 +42,5 @@ To access elements within a struct the '.' dot operator is used with the name of
 MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis. There are many functions related to visualizing data such as scatter(), title(‘figure title’),xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
 
 #### Tool Boxes
-Many tool boxes are available use. These range from tools used for machine learning to financial aspects.
+Many tool boxes are available  for use. These range from tools used for machine learning to financial tools.
 
