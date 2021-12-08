@@ -36,10 +36,6 @@ end
 MATLAB has arrays, tables, structures and cell arrays as data structures. 
 
 #### Plotting 
-Has many functions related to visualizing data for analysis such as scatter(), title(‘figure title’), xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax])
+MATLAB has many functionalities for getting plotting data which makes it super reliable for data analysis.There are many functions related to visualizing data such as scatter(), title(‘figure title’), xlabel(‘x axis label’), ylabel(‘y axis label’), xticks([1:n]) and axis([xmin xmax ymin ymax]. 
 
-
-
-
-[Accessing Data](https://www.mathworks.com/help/matlab/matlab_prog/access-data-in-a-table.html)
 
